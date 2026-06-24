@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fleverandorer\u002F[assignmentId]","\u002Fmedarbejdere\u002F[workerId]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
